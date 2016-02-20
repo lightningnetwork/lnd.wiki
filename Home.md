@@ -1,6 +1,8 @@
 Lightning Network - LND wiki
 
-Short term roadmap:
+This is the wiki / documentation for LND.  There's not much here but we'll expand docs soon.
 
-First thing to do: write short term development roadmap.  Estimated time: Today (2016-02-20)
+[[Development Roadmap]]
+
+
 
