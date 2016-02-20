@@ -6,16 +6,16 @@ We want to make the two branches modular and independent to the extent possible 
 
 Single-Lightning channel code next steps:
 
-* implement new sighash types for segwit
-* spend from p2wpkh outputs in the uspv wallet
-* add feature flag bits and error handling to LNDC negotiation
-* get op_csv into segnet (failing that, make a different segnetCSV, but avoid if at all possible)
-* integrate channel state serialization into uspv db
-* negotiate fund tx over LNDC, broadcast to segnet and store on disk
-* update channel state over LNDC, with elkrem in db
-* monitoring for un-cooperative channel close and invalid close (no outsourcing in LND yet, can be a separate executable)
-* negotiate cooperative channel close, broadcast to segnet, and update db
-* user specified un-cooperative close, broadcast to segnet, track op_csv output in wallet db (auto-sweep?)
+- [ ] implement new sighash types for segwit
+- [ ] spend from p2wpkh outputs in the uspv wallet
+- [ ] add feature flag bits and error handling to LNDC negotiation
+- [ ] get op_csv into segnet (failing that, make a different segnetCSV, but avoid if at all possible)
+- [ ] integrate channel state serialization into uspv db
+- [ ] negotiate fund tx over LNDC, broadcast to segnet and store on disk
+- [ ] update channel state over LNDC, with elkrem in db
+- [ ] monitoring for un-cooperative channel close and invalid close (no outsourcing in LND yet, can be a separate executable)
+- [ ] negotiate cooperative channel close, broadcast to segnet, and update db
+- [ ] user specified un-cooperative close, broadcast to segnet, track op_csv output in wallet db (auto-sweep?)
 
 That should be it for single channel.  No problem right :)
 
