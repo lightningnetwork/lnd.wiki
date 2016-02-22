@@ -6,8 +6,8 @@ We want to make the two branches modular and independent to the extent possible 
 
 Single-Lightning channel code next steps:
 
-- [ ] implement new sighash types for segwit
-- [ ] spend from p2wpkh outputs in the uspv wallet
+- [x] implement new sighash types for segwit (mostly)
+- [x] spend from p2wpkh outputs in the uspv wallet
 - [ ] add feature flag bits and error handling to LNDC negotiation
 - [ ] get op_csv into segnet (failing that, make a different segnetCSV, but avoid if at all possible)
 - [ ] integrate channel state serialization into uspv db
